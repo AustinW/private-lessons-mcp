@@ -46,10 +46,10 @@
     "prepublishOnly": "npm run generate && npm run build && npm test"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "commander": "^14.0.2",
     "openapi-fetch": "^0.15.0",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "optionalDependencies": {
     "@napi-rs/keyring": "^1.2.1"
@@ -58,7 +58,7 @@
     "@types/node": "^22.19.1",
     "openapi-typescript": "^7.10.0",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "js-yaml": "^4.3.0",
